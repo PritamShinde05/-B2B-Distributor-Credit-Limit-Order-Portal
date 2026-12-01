@@ -1,0 +1,6 @@
+{
+  "name": "B2B Distributor & Credit-Limit Order Portal",
+  "description": "Multi-Tier B2B Distributor & Credit-Limit Order Portal built with Core PHP 8.x MVC, MySQL 8.0, Bootstrap 5, jQuery, and Dompdf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
